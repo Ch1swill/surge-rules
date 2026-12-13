@@ -42,3 +42,5 @@ DOMAIN-SUFFIX,apt-hcloud.com
 DOMAIN-SUFFIX,233netbest.com
 DOMAIN-SUFFIX,xmancdn.com
 DOMAIN-SUFFIX,huacloud.dev
+# SSLINKS
+DOMAIN-SUFFIX,sub.sslinks.co.in
